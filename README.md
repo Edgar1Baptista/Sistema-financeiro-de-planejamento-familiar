@@ -1,7 +1,7 @@
 # SFPF — Sistema Financeiro de Planeamento Familiar
 **Instituto Superior Politécnico Metropolitano de Angola**  
-Grupo 15 · Arquitectura e Modelagem de Sistemas  
-José Afonso (Líder) · José Da Silva (Analista) · Edgar Da Conceição (Redador)
+Grupo 15 · Projecto de sistemas 
+Desenvovedores: José Afonso (Líder) · José Da Silva (Analista) · Edgar Da Conceição (Redador)
 
 ---
 
